@@ -4,7 +4,7 @@
 
 There's no rule against asking Claude for help before you've tried this yourself, but consider it a friendly guideline. The point of this exercise is to build your own instincts — the growth comes from wrestling with the code yourself, not from reading someone else's refactor. Claude is genuinely useful here, it's just better used *after* your own attempt than instead of one.
 
-So give it a real try with your own hands and judgment first. When your tests pass (or you're stuck and want a second opinion), bring it back — see "When you're ready for a review" below.
+So give it a real try with your own hands and judgment first. When you're done (see "Definition of done" below), or you're stuck and want a second opinion, bring it back — see "When you're ready for a review" below.
 
 ## Setup
 
@@ -14,7 +14,7 @@ This is a standalone Go module with its own go.mod, independent of every other e
 
 * Any modifications to a test should maintain the spirit of the original test.
 * Keep `ScheduleNextService`'s exported name and its `(string, time.Time) (time.Time, error)` signature intact.
-* Keep the equipment-specific numbers themselves exactly as they are today: a 90-day baseline, tractors at -10 days, harvesters at -20 days, and irrigation pumps at +15 days.
+* Keep the equipment-specific numbers exactly as they are today: a 90-day baseline, tractors at -10 days, harvesters at -20 days, and irrigation pumps at +15 days. Drones, once you add them, are at +30 days.
 
 ## Running Tests
 
@@ -30,7 +30,27 @@ The fleet only has three equipment types today, all wired in by hand, so nobody'
 
 ### The Breaking Point
 
-The co-op is adding drones for crop monitoring to the fleet, and the equipment-onboarding form now lets a technician type in any equipment type string directly, free text, no longer limited to the three the system already knows about. The moment someone enters "drone" — or just fat-fingers "Tractor" with a capital T — `ScheduleNextService` doesn't reject it and doesn't fall back to the baseline. It crashes the request outright, taking down whatever called it, because nothing between the typo and the number it was about to use ever stopped to check whether a match was actually found.
+The co-op is adding drones for crop monitoring to the fleet, and the equipment-onboarding form now lets a technician type in any equipment type string directly, free text, no longer limited to the three the system already knows about. The moment someone enters "drone" — or just fat-fingers "Tractor" with a capital T — `ScheduleNextService` doesn't reject it and doesn't fall back to the baseline. It crashes the request outright.
+
+Once you're done, all of this is true:
+
+* `drone` is a supported equipment type, serviced every 120 days (the 90-day baseline +30).
+* Equipment types are matched ignoring capitalization and surrounding whitespace, because people type them by hand: `Tractor`, `DRONE`, and `  irrigation_pump` work exactly like `tractor`, `drone`, and `irrigation_pump`.
+* A type that still doesn't match anything (like `tracter`) returns an error that includes what was typed. It never panics.
+* A type that's blank once whitespace is trimmed (like `"   "`) returns an error. It never panics.
+* Tractors, harvesters, and irrigation pumps keep exactly the intervals they have today (80, 70, and 105 days).
+
+All of this is written down as `TestBreakingPoint` at the bottom of the test file. It's skipped for now — see Definition of done.
+
+## Definition of done
+
+You're done when all of these are true:
+
+* You've refactored the code, and `go test ./...` passes. You should only have needed to update the seam helper at the top of the test file, plus the "unrecognized equipment type" test in `TestScheduleNextService`, whose comment says it's expected to change.
+* You've deleted the `t.Skip` line at the top of `TestBreakingPoint` and made the change described in The Breaking Point.
+* `go test ./...` passes with `TestBreakingPoint` included.
+
+How that second step felt is your signal for how the refactor went. If adding drones and cleaning up the input was a few lines in one place, your structure was ready for it. If you had to touch several places, or reopen what you just refactored, that's worth bringing to the review.
 
 ## Goals
 
@@ -50,4 +70,4 @@ The co-op is adding drones for crop monitoring to the fleet, and the equipment-o
 
 ## When you're ready for a review
 
-Don't look for a solution here — there isn't one checked in. Once your tests pass and you're happy with your refactor (or you're stuck and want a second opinion), bring your code to Claude and ask for a review of this exercise. Claude will read this README, the original code, and progress.jsonl, then walk through: your approach → bugs/issues → an idiomatic Go alternative → the backend concept behind it → one thing to remember. It'll also update progress.jsonl with what it saw.
+Don't look for a solution here — there isn't one checked in. Once you've hit the definition of done (or you're stuck and want a second opinion), bring your code to Claude and ask for a review of this exercise. Claude will read this README, the original code, and progress.jsonl, then walk through: your approach → bugs/issues → an idiomatic Go alternative → the backend concept behind it → one thing to remember. It'll also update progress.jsonl with what it saw.
