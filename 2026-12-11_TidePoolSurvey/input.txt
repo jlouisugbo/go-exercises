@@ -1,0 +1,145 @@
+pool-1: 21 sea urchins, 13 sea stars, 9 limpets, 40 crabs, 13 barnacles
+pool-2: 24   whelks, 40 periwinkles, 30   limpets, 9 periwinkles, 13 sculpins
+pool-3: 14 sea urchins, 17 limpets, 16 barnacles, 5 crabs, 3   sculpins
+pool-4 : 36 limpets, 5 periwinkles, 19 mussels, 19 sculpins
+
+pool-5: 21 chitons, 30 periwinkles, 15 anemones, 4 anemones, 39 sculpins, 37 sea stars, 6 barnacles, 13 barnacles
+pool-6: 29   chitons, 6 sculpins, 1 periwinkles, 40 crabs, 36 periwinkles, 37   barnacles
+   
+pool-7: 0 hermit crabs, 34   hermit crabs, 17 sea urchins, 10   periwinkles
+pool-8: 8 mussels, 37   whelks
+pool-9 : 27 sea urchins, 19 whelks
+pool-10: 2 sea stars, 16 crabs, 4 sculpins, 27   anemones, 33   whelks, 24   chitons
+
+pool-11: 5 anemones, 34 crabs,
+
+pool-12: 7 mussels, 1 mussels, 23 sea urchins
+pool-13: 32   anemones, 30 crabs
+
+  pool-14: 13 sculpins , 2 crabs , 8 crabs
+   
+pool-15: 11 sea stars , 26 limpets
+pool-16: 3 crabs, 0 barnacles, 10 chitons, 37 sea stars
+pool-17: 6 mussels, 28 whelks, 25 anemones, 30   sea stars, 29 periwinkles
+pool-18: 13   crabs , 7 limpets
+pool-19: 16 hermit crabs, 8 barnacles, 20 mussels, 30   crabs, 5   crabs, 15 anemones
+pool-20 : 21 sea urchins, 29 chitons, 38   periwinkles
+
+pool-21: 6 anemones, 11 limpets, 18 anemones
+pool-22: 24 sea urchins , 20 crabs , 13 anemones , 39 sculpins , 7 crabs , 35 mussels
+pool-23: 5 periwinkles , 13 sea stars , 24 anemones , 1   whelks
+   
+pool-24: 27 sea stars, 34 periwinkles, 31 crabs, 21 hermit crabs
+pool-25: 12 sculpins , 6   sea stars , 13 crabs
+
+pool-26: 27 sea urchins , 10 sculpins , 32 periwinkles , 30 sculpins,
+  pool-27: 40 mussels, 3 limpets, 0   sculpins, 20 whelks, 19 periwinkles, 40 chitons
+  pool-28 : 29 barnacles, 40   sea stars
+pool-29: 22 barnacles, 29 sculpins
+
+  pool-30: 32 sculpins, 34 periwinkles, 24 barnacles
+pool-31: 34   sculpins, 14 hermit crabs, 36   mussels, 22 hermit crabs,
+  pool-32: 29   whelks , 11 hermit crabs
+pool-33: 4 limpets, 28 sculpins, 10 sea urchins, 13 anemones, 9   sculpins, 36 chitons, 21 sea stars
+pool-34 : 33   periwinkles, 13 mussels, 4 mussels, 34 sea urchins, 28 barnacles, 4 crabs
+pool-35: 37   sea stars, 37   whelks, 13 sea stars,
+pool-36 : 39   barnacles, 15 periwinkles, 9 crabs, 2   sculpins, 12 hermit crabs, 25 sculpins, 30 periwinkles,
+  pool-37: 33 crabs , 15 sea urchins , 23 whelks , 18 sea urchins , 10   crabs
+   
+  pool-38: 22   anemones, 31 mussels, 14 chitons
+pool-39: 35 anemones, 10 chitons
+pool-40: 18 periwinkles, 6 sculpins, 18 sea stars, 4 mussels, 10 anemones, 33 crabs
+pool-41: 0 anemones , 26 periwinkles
+pool-42: 23 limpets, 13 sculpins, 1 limpets, 20   hermit crabs, 7 mussels, 5 hermit crabs, 5 crabs, 15 crabs
+pool-43: 35 chitons , 16   sea stars , 4 limpets , 14 sea stars
+pool-44: 0 limpets, 33 sea urchins, 39 mussels, 25 sea stars, 4 limpets
+pool-45: 12 sculpins , 26 sculpins , 26   whelks
+
+pool-46 : 20 sculpins, 32 sea stars, 20 periwinkles
+pool-47: 25 limpets, 40 chitons, 24 hermit crabs, 15 sculpins
+pool-48: 9 sea stars, 1 crabs, 4 chitons, 12 chitons, 35 limpets, 33 sea urchins
+pool-49: 4 mussels, 17 barnacles, 5 limpets, 9   sculpins, 1 crabs, 5 crabs, 13 sculpins, 17 whelks
+pool-50 : 18 crabs, 0 anemones, 13 periwinkles, 24 periwinkles, 21 sea stars, 30 sculpins, 15 mussels
+pool-51: 0 mussels, 32 chitons, 38 barnacles
+pool-52: 10 periwinkles, 6 anemones, 7 periwinkles, 29 anemones, 6 mussels
+pool-53: 33 barnacles, 15 periwinkles, 5 crabs, 5 limpets, 40 whelks
+pool-54: 4 periwinkles, 15 periwinkles, 0   sea urchins, 7   sea urchins,
+
+pool-55: 30   sea urchins, 32 sea stars, 11 hermit crabs, 12 anemones
+pool-56: 8   sea urchins, 19   limpets, 14 sea stars, 34 periwinkles, 22 whelks
+
+pool-57: 33 hermit crabs, 10 whelks
+   
+pool-58: 0 barnacles, 6 sculpins, 29 sea urchins, 40 mussels, 7 sculpins
+
+pool-59: 14 hermit crabs, 25 hermit crabs, 8 sculpins, 8 whelks, 26 sculpins
+
+pool-60: 20 sea stars, 34 crabs, 24 limpets, 15 barnacles, 39 barnacles, 22 hermit crabs, 8 crabs, 40 periwinkles, 12 periwinkles
+  pool-61: 8 anemones, 29   crabs, 11 whelks, 19 sea urchins, 36   chitons,
+   
+pool-62: 19 barnacles, 16 sculpins, 1 sculpins, 37   whelks
+pool-63: 20 barnacles, 23 sea stars, 12 crabs
+   
+pool-64: 38 sea stars, 24 periwinkles, 16   anemones, 11 anemones, 39 chitons
+pool-65: 30 whelks, 5 anemones, 10   chitons, 32 crabs,
+  pool-66: 13 limpets , 23 hermit crabs , 39 chitons , 23 limpets,
+
+pool-67: 14 anemones, 13   chitons, 35 chitons, 8 limpets
+pool-68 : 4 periwinkles, 8 chitons, 6 crabs, 22 sea stars, 34   whelks, 27 periwinkles
+pool-69: 22 sea stars, 39 barnacles, 1 mussels, 13 periwinkles, 28 chitons, 35   sea urchins
+  pool-70: 26 limpets, 35 periwinkles, 15 sculpins, 20 sea urchins, 9 sea urchins, 37   whelks
+   
+pool-71: 0 mussels, 40 sea urchins
+pool-72: 21 sea stars, 16 mussels, 31 sculpins, 8 sea urchins
+pool-73: 8 limpets , 36 periwinkles , 14 anemones , 32 chitons , 16 mussels
+pool-74: 19 hermit crabs, 25 sea stars, 13 crabs, 14   crabs
+pool-75 : 20   sea urchins, 8 periwinkles, 16 sculpins, 11   hermit crabs
+pool-76: 32 mussels, 9 sea urchins, 38 sea urchins
+  pool-77: 5 mussels, 11 limpets, 0 mussels, 28 chitons, 18 hermit crabs
+pool-78: 18 hermit crabs , 7 sea stars , 1 periwinkles , 39 sea urchins , 15 sea stars
+   
+pool-79: 0 anemones, 13 crabs, 11 crabs, 10   mussels, 8 anemones
+
+pool-80: 7 barnacles, 33 sculpins, 5 limpets, 12   hermit crabs, 15 barnacles, 40 chitons, 6 chitons
+pool-81: 15 hermit crabs, 7 sea stars
+
+pool-82: 4 sea stars, 38 sculpins, 12   barnacles, 34 barnacles, 27 crabs, 0 sculpins, 28 anemones
+pool-83: 38 anemones, 15 barnacles, 11 limpets, 27 crabs
+pool-84: 26 limpets, 15 barnacles, 18 mussels, 39 crabs, 1 whelks, 10 chitons, 12 mussels
+pool-85: 23 sea urchins, 18 barnacles, 13 chitons, 38 hermit crabs, 4 mussels, 3 hermit crabs, 6 sea urchins, 28   sculpins
+   
+pool-86: 34 sea stars, 19 hermit crabs, 13 sculpins
+
+pool-87: 0 whelks, 3 sea urchins, 30 chitons, 15   barnacles, 17 anemones, 21 limpets, 15 barnacles
+pool-88: 28 barnacles , 19 limpets , 18 chitons , 0 anemones , 0 anemones , 23   hermit crabs , 19 crabs
+pool-89: 6 sculpins, 19   limpets, 5 barnacles, 11 barnacles
+pool-90 : 10 periwinkles, 13 sea stars, 32 sculpins, 24 sea urchins, 17 hermit crabs
+   
+  pool-91: 33 sculpins , 34 periwinkles , 8 barnacles , 20 sea urchins
+   
+pool-92: 12 sea stars , 4   sculpins , 32 mussels , 12 mussels , 16 limpets , 2   chitons , 2 hermit crabs , 31   sea stars
+   
+pool-93: 4 barnacles, 24   sculpins, 9 whelks, 38 barnacles, 22 sea urchins, 26 limpets
+pool-94: 23 crabs , 30 sea stars , 38 sea urchins , 22 anemones
+pool-95: 0   anemones , 8 hermit crabs
+pool-96: 0 limpets, 10 limpets, 34 periwinkles
+pool-97 : 18   limpets, 34 whelks, 17   periwinkles, 21 chitons
+  pool-98: 38 sea urchins , 11 sea urchins , 26 sculpins
+pool-99: 21 sea stars, 4 barnacles, 8   barnacles, 3   crabs,
+
+pool-100: 28 sea urchins , 7 mussels , 1   limpets , 0 sea urchins , 28 limpets
+pool-101: 14 crabs, 13 whelks, 20 barnacles, 20 chitons, 24 limpets, 1   sculpins, 38   crabs, 0 whelks
+pool-102 : 31 limpets , 17 sculpins , 13 crabs , 14 limpets , 38 periwinkles , 22 whelks
+pool-103: 38 mussels , 0 chitons , 3 crabs , 13   anemones , 17 limpets , 20 barnacles,
+pool-104: 34 sea stars, 11 hermit crabs, 36 mussels, 7 periwinkles, 3 sea stars, 2 anemones
+pool-105: 12 sea stars, 20 crabs, 31 periwinkles
+   
+  pool-106: 21 sculpins, 34 mussels, 32 sea stars, 2 sculpins, 29   crabs, 5 barnacles, 8 barnacles, 36 limpets
+pool-107: 16   crabs , 15 periwinkles , 18 hermit crabs , 38 sculpins , 2 anemones , 16 sea stars
+pool-108 : 11   mussels, 6 mussels, 1 periwinkles, 4   whelks
+
+pool-109 : 5   mussels, 15 limpets, 5 sculpins, 1   mussels, 26 whelks, 2   whelks, 38 sea stars
+   
+pool-110: 6 sea stars, 4 hermit crabs, 23 barnacles, 2 chitons, 2   sea stars, 30 sculpins, 28 mussels
+pool-111: 37 sculpins
+pool-112: 37 sculpins
